@@ -32,4 +32,4 @@ harvester included, automated tests in CI, and a page or sample run that shows t
   each run against it.
 - **Safe by default.** Dry runs first, verified backups, and nothing published until the blocking checks pass.
 
-**Stack:** Python · SQL · R · dbt · Apache Airflow · DuckDB · PostgreSQL · SQLite · MongoDB · pytest · GitHub Actions
+**Stack:** Python · SQL · R · dbt · Apache Airflow · DuckDB · PostgreSQL · SQLite · MongoDB · pytest
