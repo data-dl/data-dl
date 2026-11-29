@@ -14,6 +14,11 @@ harvester included, automated tests in CI, and a page or sample run that shows t
 | [**population-health-pipeline**](https://github.com/data-dl/population-health-pipeline) | Five weekly healthcare supplier feeds (roster, screenings, labs, appointments, pharmacy claims) governed by data contracts with 63 rules, loaded into an audited DuckDB warehouse, then nine dbt quality measures with equity reporting and a de-identified release behind a 12-check leak gate. Runs locally or on Apache Airflow. | 5,000 synthetic patients; all 269 planted defects caught; every measure matches an independent calculation at every clinic; 84 tests on Linux and Windows. [Live report](https://data-dl.github.io/population-health-pipeline/) |
 | [**directory-qa-pipeline**](https://github.com/data-dl/directory-qa-pipeline) | A controlled monthly data-quality cycle for a healthcare provider directory on a legacy single-file database: a 22-rule registry with severities, duplicate classification with a human decision log, verified backups, and a READY / NOT READY gate before anything is published. | 25,000 synthetic listings with 20 kinds of planted defect; 243 duplicates removed with zero false deletions; 69 tests. [Sample run](https://github.com/data-dl/directory-qa-pipeline/blob/main/docs/sample_run/summary.md) |
 
+## Data operations and automation
+
+| Project | What it does | Proof |
+|---|---|---|
+| [**civicworks-automation-lab**](https://github.com/data-dl/civicworks-automation-lab) | Eight pipelines for the work around the data: a printed directory, a public data release, quarterly Excel reporting, daily export QA, a compliance cycle, master-data stewardship, roster reconciliation, and an orchestrator with approval gates. Each step's code and database rules are explained on the site, and each pipeline has one safeguard you can switch off to see what it prevents. | 108 tests and a from-scratch install on Linux and Windows in CI; experiments on the real code found and fixed three silent-data bugs. [Live site](https://data-dl.github.io/civicworks-automation-lab/) |
 ## Other data projects
 
 | Project | What it does | Data |
